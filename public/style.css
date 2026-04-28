@@ -1,0 +1,21 @@
+body{
+ font-family: Arial;
+ text-align:center;
+ background:#f5f5f5;
+}
+
+.container{
+ margin-top:50px;
+}
+
+button{
+ padding:15px;
+ margin:10px;
+ font-size:16px;
+ cursor:pointer;
+}
+
+select,input{
+ padding:10px;
+ margin:10px;
+}

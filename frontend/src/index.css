@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased bg-neutral-950 text-neutral-100;
+  }
+}
+
+.glass-panel {
+  @apply bg-neutral-900/50 backdrop-blur-md border border-neutral-800 rounded-xl shadow-2xl;
+}
